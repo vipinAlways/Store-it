@@ -92,6 +92,7 @@ const OtpModel = ({
                 className="shad-submit-btn h-12"
                 type="submit"
                 onClick={handleSubmit}
+                disabled={isLoading}
               >
                 Continue{" "}
                 {isLoading && (
